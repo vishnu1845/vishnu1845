@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Vishnu 👋
 
-<!--
-**vishnu1845/vishnu1845** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer at **FirstCry**, Pune.
+I build fast, modern Angular apps with Signals, zoneless change detection and SSR.
 
-Here are some ideas to get you started:
+### 🚀 Featured
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **NgMastery**: learn Angular 22 one live demo at a time. 52 topics, 412 lessons, and an
+  interview-ready answer for every lesson.
+  ([live site](https://ng-mastery.onrender.com) · [code](https://github.com/vishnu1845/ng-mastery))
+
+### 🛠 Stack
+
+Angular · TypeScript · RxJS · NgRx · Signals · SSR · Vitest · Playwright
+
+### 📫 Connect
+
+[LinkedIn](https://www.linkedin.com/in/vishnu-bandgar) · vishnubandgar36@gmail.com
